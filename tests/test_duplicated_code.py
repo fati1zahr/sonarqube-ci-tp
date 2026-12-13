@@ -22,4 +22,6 @@ def test_summarize_refunds_handles_empty_values():
         "average": 0,
         "minimum": 0,
         "maximum": 0,
+        "positive_count": 0,
+        "range": 0,
     }
